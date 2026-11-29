@@ -1,0 +1,8 @@
+{
+  "name": "markdown-utilities",
+  "description": "Tools for managing Markdown files: a skill that adds or refreshes a table of contents by running a Python script.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jon Belinfante"
+  }
+}

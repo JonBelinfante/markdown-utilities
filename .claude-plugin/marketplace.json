@@ -1,0 +1,14 @@
+{
+  "name": "markdown-utilities",
+  "owner": {
+    "name": "Jon Belinfante"
+  },
+  "plugins": [
+    {
+      "description": "Tools for managing Markdown files: add or refresh a table of contents.",
+      "name": "markdown-utilities",
+      "source": "./plugins/markdown-utilities",
+      "version": "1.0.0"
+    }
+  ]
+}
