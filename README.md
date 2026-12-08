@@ -85,8 +85,22 @@ From the repository root:
 python3 -m unittest discover -s tests -v
 ```
 
-The tests use only the standard library, so they run on the same Python that runs the tool.
+The tests use only the standard library, so they run on the same Python that runs the tool. They have passed on Python 3.9 and 3.12 to 3.14, but have not been run on 3.10 or 3.11.
+
+## Questions, feedback and contributions
+
+Feedback and suggestions are welcome. For a concern about a contents list, open an issue (there is a form for it). For questions, ideas and general feedback, start a [discussion](https://github.com/JonBelinfante/markdown-utilities/discussions). The maintainer reads both, and a change to the tool is the maintainer's decision.
+
+Changes are not accepted at this point. Only collaborators can open a pull request. The project is under the Apache License 2.0, so anyone may clone it, fork it and change their copy. [CONTRIBUTING.md](CONTRIBUTING.md) says the same. To report a vulnerability, see [SECURITY.md](SECURITY.md).
+
+The history was scanned for secrets with gitleaks 8.30.1 on 8 December 2026 and no leaks were found.
+
+## Authorship and citation
+
+This project is designed and directed by Jon Belinfante. The idea, the requirements and every decision are his. The code is written by Claude (Anthropic) as a coding assistant, working to that design and under his review.
+
+To cite the project, use [CITATION.cff](CITATION.cff). GitHub shows it as "Cite this repository".
 
 ## Licence
 
-No licence is set yet. Until one is added, the code is not licensed for reuse.
+The tool is open source under the [Apache License 2.0](LICENSE). Anyone may use, modify and redistribute it, including commercially, under the terms of the licence. Keep the [NOTICE](NOTICE) file when you share it.

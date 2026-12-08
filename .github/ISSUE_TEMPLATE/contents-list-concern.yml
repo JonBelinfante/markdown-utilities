@@ -1,0 +1,36 @@
+name: A concern about a contents list
+description: A heading or link that the tool lists wrongly, or misses.
+title: "Contents list concern: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A change to the tool is the maintainer's decision, and changes are not accepted as pull requests.
+        Questions, ideas and general feedback belong in Discussions. Please do not paste secrets or private text.
+  - type: textarea
+    id: case
+    attributes:
+      label: The Markdown
+      description: A few lines that show the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What the tool wrote
+      description: The command you ran and its output.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What you expected, and why
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: The versions of markdown-utilities and Python, for example 1.0.0 and 3.12.
+    validations:
+      required: true

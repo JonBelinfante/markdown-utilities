@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "markdown-utilities: Markdown table of contents tool"
+abstract: >-
+  A local, deterministic tool that adds or refreshes a table of contents in a
+  Markdown file, using the Python standard library only, packaged as a Claude
+  Code plugin. Designed and directed by Jon Belinfante; implemented with Claude
+  (Anthropic) as a coding assistant.
+authors:
+  - family-names: Belinfante
+    given-names: Jon
+license: Apache-2.0
+repository-code: "https://github.com/JonBelinfante/markdown-utilities"
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - Markdown
+  - table of contents
+  - Python
+  - Claude Code plugin
+  - deterministic
